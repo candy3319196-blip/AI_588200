@@ -1,0 +1,5 @@
+{
+  "service": "pushplus",
+  "token": "在这里填你的PushPlus_token",
+  "note": "复制本文件为 push_config.json 并填入 token（https://www.pushplus.plus 获取）。"
+}

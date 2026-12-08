@@ -1,0 +1,21 @@
+{
+ "best_params": {
+  "hold_days": 10,
+  "trend_ma": 0
+ },
+ "oos": {
+  "n_days": 592.0,
+  "years": 2.3492063492063493,
+  "total_return": 1.7555818291357514,
+  "annual_return": 0.5395297977732105,
+  "annual_vol": 0.4619675289222001,
+  "sharpe": 1.1678954991316557,
+  "sortino": 1.7520029165117181,
+  "max_drawdown": -0.5242997466921206,
+  "max_dd_days": 118.0,
+  "calmar": 1.0290483662774554,
+  "turnover_per_year": 11.91891891891892,
+  "avg_exposure": 0.7381756756756757,
+  "n_trades": 28.0
+ }
+}

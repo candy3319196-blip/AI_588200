@@ -1,0 +1,41 @@
+{
+ "dual_ma": {
+  "algorithm_return": 0.7766657389,
+  "annual_algo_return": 0.27469952543059,
+  "benchmark_return": 0.15381337277491,
+  "annual_benchmark_return": null,
+  "max_drawdown": 0.28318997987548,
+  "sharpe": 0.61022052689048,
+  "sortino": 0.83160187649447,
+  "alpha": 0.21302063416725,
+  "beta": 0.97294787782185,
+  "win_ratio": 0.23529411764706,
+  "turnover_rate": 0.015260534952892
+ },
+ "macd": {
+  "algorithm_return": 2.1108577103,
+  "annual_algo_return": 0.61488631417753,
+  "benchmark_return": 0.15381337277491,
+  "annual_benchmark_return": null,
+  "max_drawdown": 0.29578488496757,
+  "sharpe": 1.4335570718574,
+  "sortino": 2.4035386916845,
+  "alpha": 0.55142440112321,
+  "beta": 1.0529698331226,
+  "win_ratio": 0.51851851851852,
+  "turnover_rate": 0.031666493175456
+ },
+ "donchian": {
+  "algorithm_return": 0.3321187471,
+  "annual_algo_return": 0.12874060121498,
+  "benchmark_return": 0.15381337277491,
+  "annual_benchmark_return": null,
+  "max_drawdown": 0.15997156755715,
+  "sharpe": 0.42610933953874,
+  "sortino": 0.45956202700578,
+  "alpha": 0.083406993876717,
+  "beta": 0.23937210984926,
+  "win_ratio": 0.36363636363636,
+  "turnover_rate": 0.013349596857802
+ }
+}

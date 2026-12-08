@@ -1,0 +1,15 @@
+# 依赖与本地环境
+.venv/
+__pycache__/
+*.pyc
+
+# 敏感信息（永不提交）
+logs/
+state/push_config.json
+state/news_today.json
+state/position.json
+
+# 临时文件
+scrub_secrets.py
+*.tmp
+~$*

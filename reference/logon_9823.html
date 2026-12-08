@@ -1,0 +1,154 @@
+﻿<h3>JQData安装\登录\流量查询</h3>
+<h3>- <strong>如何安装使用JQData</strong></h3>
+<div class="block">
+
+
+<p><strong>安装/升级/使用jqdatasdk包</strong></p>
+
+
+<ul>
+  <li> 申请试用，开通权限后，您可以在本地安装和使用JQData。</li>
+<li><strong>Python用户请按以下教程安装使用，</strong>如在使用中遇到问题，可以联系官网在线客服或在<a href="https://www.joinquant.com/view/community/list?listType=2&keyword=&type=isNew&tags=">社区问答板块留言</a>，有专门的技术顾问跟进。</li> 
+</ul>
+
+
+</div>
+<p><br></p>
+<h5><strong>安装JQData</strong></h5>
+<div class="block">
+
+
+<ul>
+&nbsp &nbsp如您本地已有python环境，打开本地cmd终端或Mac终端，将路径切换到python目录下，直接使用pip语法即可安装。在安装中出现任何<strong>问题，可查看<a href="https://www.joinquant.com/post/12479?tag=algorithm">JQData安装教程</a></strong>，内有详细解答。
+
+</ul>
+
+
+</div>
+<pre><code class="python language-python">pip install jqdatasdk
+</code></pre>
+<p><br></p>
+<h5><strong>升级JQData</strong>：</h5>
+<div class="block">
+
+
+<ul>
+&nbsp &nbspJQData预计<strong>每2周</strong>会发布一次迭代版本，增加更多维度的基础数据以及因子类数据，已有python环境的用户可以使用如下语句完成升级：
+</ul>
+</div>
+<pre><code class="python language-python">  pip install -U jqdatasdk
+</code></pre>
+<div class="block">
+
+
+<ul>
+&nbsp &nbsp windows用户可以直接点击[新版本链接](https://www.joinquant.com/jqdatasdk/download/win64)下载安装。或打开cmd终端，切换到JQData所在路径下，通过下述语句升级到最新版本。
+
+</ul>
+</div>
+<pre><code class="python language-python">C:\JQData&gt;python.exe -m pip install jqdatasdk
+</code></pre>
+<p><img src="https://image.joinquant.com/3d80d0c3ad8c7fee4e3382bd907e6814"></p>
+<div class="block">
+
+
+<ul>
+安装时如果提示需要C++组件又不想安装的, 可以手动安装一下较低版本的thriftpy2  
+</ul>
+</div>
+<pre><code class="python language-python">pip install thriftpy2==0.4.20
+</code></pre>
+<p><br></p>
+<h3>- <strong>登录JQData</strong></h3>
+<div class="block">
+
+
+<ul>
+&nbsp &nbsp 安装完成后，导入JQData，并认证用户身份。认证完毕显示“auth success”后即可使用，认证步骤如下：
+</ul>
+</div>
+<pre><code class="python language-python">from jqdatasdk import *
+auth('账号','密码') #账号是申请时所填写的手机号；密码为聚宽官网登录密码
+</code></pre>
+<div class="block">
+
+<p><strong>使用细则</strong></p>
+
+
+<ul>
+<li><strong>调用数据:</strong>详见下一步任务[登录JQData]</li>
+<br>
+<li><strong>每天可访问数据条数:</strong>由于用户访问数据会给服务器造成一定的压力，JQData开放给试用账号的每天可访问数据为100万条，基本上能够满足大部分用户的需要；如需更多的访问条数，可以付费升级为<strong>正式账号</strong>。</li>
+<br>
+<li> <strong>因子数据和特色数据:</strong>如果您还想使用Alpha特色因子，技术指标因子，tick数据，您可以将账号升级到正式版、标准版或专业版。</li>
+<br>
+<li><strong>问题反馈和其他数据需求:</strong>如果您在使用JQData的过程中遇到问题，或者希望JQData能够加入更多的数据，请您通过[社区提问](/community)的方式或者联系官网右下角的在线客服。</li>
+</ul>
+</div>
+<p></div></p>
+<p><p>&lt;strong特别注意</strong></p></p>
+<div>
+
+
+<ul>
+  <li><strong>注意</strong>:JQData支持开启一个连接数，即登录一次账号算一个连接；如遇到连接数超限情况，可使用<strong>logout()</strong>函数退出已有连接后再开启新的连接。</li>
+
+</ul>
+
+</div>
+<pre><code class="python language-python">from jqdatasdk import *
+auth('ID','Password') #ID是申请时所填写的手机号；Password为聚宽官网登录密码
+</code></pre>
+<h3>- <strong>查询剩余流量</strong></h3>
+<pre><code class="python language-python">get_query_count()
+</code></pre>
+<div class="block">
+
+
+<p><strong>描述</strong></p>
+
+
+<ul>
+  <li> 查看当日剩余可调用条数，试用账号默认是每日50万条；正式账号是每日2亿条。  </li>
+
+</ul>
+
+
+
+
+<p><strong>说明</strong></p>
+
+
+<ul>
+  <li><strong>一行表示一条，如下图；如果不确定的话，可以在调用前后分别查询下可调用条数</strong><img src="https://image.joinquant.com/4dee2952abb2bf6a75ba3fedae3d5da2" />
+</li>
+
+</div>
+<h5><strong>返回</strong></h5>
+<p>一个dict，字段说明如下</p>
+<div class="next-table-first"></div>
+<table>
+<thead>
+<tr>
+<th>字段名</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>total</td>
+<td>当日可调用数据总条数</td>
+</tr>
+<tr>
+<td>spare</td>
+<td>当日剩余可调用条数</td>
+</tr>
+</tbody>
+</table>
+<p><strong>示例</strong></p>
+<pre><code class="python language-python">#查询当日剩余可调用数据条数
+count=get_query_count()
+print(count)
+
+&gt;&gt;&gt;{'total': 1000000,'spare': 996927}
+</code></pre>
